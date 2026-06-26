@@ -1,0 +1,11 @@
+name: semiconductor-diffusion-junction-depth
+
+channels:
+
+  - conda-forge
+
+dependencies:
+
+  - python
+
+  - pandas

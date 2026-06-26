@@ -1,0 +1,23 @@
+# Python
+
+__pycache__/
+
+*.pyc
+
+.ipynb_checkpoints/
+
+# Mac
+
+.DS_Store
+
+# Editors
+
+.vscode/
+
+.zed/
+
+# Temporary files
+
+*.tmp
+
+*.bak

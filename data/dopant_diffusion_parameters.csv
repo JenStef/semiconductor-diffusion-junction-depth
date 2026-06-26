@@ -1,0 +1,3 @@
+﻿Source,Species,D0_cm2_s,Ea_eV,default_Cs_cm3,diffusion_model
+B75X,boron,0.066,3.44,1.0E+20,constant-source
+P507,phosphorus,0.76,3.46,1.0E+21,constant-source

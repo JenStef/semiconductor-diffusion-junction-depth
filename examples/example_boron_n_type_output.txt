@@ -1,0 +1,43 @@
+Combined silicon diffusion model
+Choose dopant source:
+  1 = B75X (boron)
+  2 = P507 (phosphorus)
+Enter 1 or 2:  1
+
+Selected dopant source: B75X (boron)
+Thermal process:
+  - 150 C hot plate for 1 min (ignored for diffusion depth)
+  - 1100 C for 1 hour
+  - room temp for ~18 hours (ignored)
+  - 850 C for 4 hours
+
+Enter starting wafer type [n/p]:  n
+
+How would you like to define the starting wafer doping?
+  1 = from resistivity
+  2 = from conductivity
+  3 = enter background doping directly
+Enter 1, 2, or 3:  1
+Enter wafer resistivity in ohm-cm:  10.2
+Use default surface concentration Cs = 1.0e+20 cm^-3? [y/n]:  y
+
+=== Results ===
+Dopant source                  = B75X
+Dopant species                 = boron
+Starting wafer type            = n-type
+Background doping N_background = 4.5332e+14 cm^-3
+Surface concentration Cs       = 1.0000e+20 cm^-3
+D(1100 C)                      = 1.5630e-14 cm^2/s
+D(850 C)                       = 2.4190e-17 cm^2/s
+Integrated diffusion I         = 5.6615e-11 cm^2
+Characteristic depth L         = 1.0641e-05 cm = 0.1064 um
+Estimated junction depth xj    = 4.8792e-05 cm = 0.4879 um
+
+Notes:
+- This is a simplified constant-source diffusion model.
+- The 150 C hot plate bake and room-temperature hold are ignored for diffusion depth.
+- Boron on n-type Si gives the usual p-on-n junction case.
+- Phosphorus on p-type Si gives the usual n-on-p junction case.
+- Using the same dopant type as the substrate usually gives a more heavily doped surface,
+  not a true pn junction.
+
